@@ -1,12 +1,12 @@
 import Image from "next/image";
-import casaDamiaoLogo from "../../../public/images/logo-casa-damicao.png";
+import casaDamiaoLogo from "../../../public/images/logotipo-casa-damiao.png";
 
 const CasaDamiaoImage = () => {
   return (
     <Image
       src={casaDamiaoLogo}
-      width={220}
-      height={220}
+      width={160}
+      height={160}
       alt="crianças a brincar"
     />
   );
